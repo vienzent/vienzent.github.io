@@ -1,0 +1,31 @@
+{
+  "name": "vienzent.github.io",
+  "version": "3.0.0",
+  "description": "Personal portfolio website for Vienzent Jan Lugar",
+  "private": true,
+  "scripts": {
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1",
+    "preview:lan": "python3 -m http.server 4173 --bind 0.0.0.0",
+    "test:browser": "playwright test",
+    "test:browser:ui": "playwright test --ui --ui-host=127.0.0.1 --ui-port=9323",
+    "test:browser:debug": "playwright test --debug",
+    "screenshots": "playwright test tests/site-baseline.spec.js --project=chromium",
+    "report": "playwright show-report --host 127.0.0.1 --port 9323"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-personal:vienzent/vienzent.github.io.git"
+  },
+  "keywords": [
+    "portfolio",
+    "laravel",
+    "php",
+    "software-developer"
+  ],
+  "author": "Vienzent Jan Lugar",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.0"
+  }
+}

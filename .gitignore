@@ -16,3 +16,18 @@
 # End of https://www.gitignore.io/api/visualstudiocode
 
 .idea/*
+
+# Node dependencies
+node_modules/
+
+# Playwright runtime output
+test-results/
+playwright-report/
+blob-report/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/workspace.xml
+# Private portfolio redesign working material
+/docs/site-redesign/

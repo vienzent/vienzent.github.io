@@ -1,148 +1,61 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-
-    <title>Vienzent Jan Lugar | Full-Stack Developer</title>
-
-    <meta name="description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations."/>
-    <meta name="author" content="Vienzent Jan Lugar"/>
-    <meta name="robots" content="index, follow"/>
-    <meta name="googlebot" content="index, follow, max-image-preview:large"/>
-    <meta name="referrer" content="strict-origin-when-cross-origin"/>
-    <meta name="theme-color" content="#0e0e0e"/>
-    <meta name="keywords" content="Vienzent Jan Lugar, Laravel Developer, PHP Developer, Full-Stack Developer, Web Developer, JavaScript Developer, React Developer, Vue Developer, API Developer, Software Engineer, Davao City Developer, Philippines Developer"/>
-
-    <link rel="canonical" href="https://www.vienzent.dev/"/>
-
-    <meta name="image" content="https://www.vienzent.dev/assets/images/og-cover.jpg"/>
-
-    <meta itemprop="name" content="Vienzent Jan Lugar | Full-Stack Developer"/>
-    <meta itemprop="description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations."/>
-    <meta itemprop="image" content="https://www.vienzent.dev/assets/images/og-cover.jpg"/>
-
-    <meta property="og:type" content="website"/>
-    <meta property="og:title" content="Vienzent Jan Lugar | Full-Stack Developer"/>
-    <meta property="og:description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations."/>
-    <meta property="og:url" content="https://www.vienzent.dev/"/>
-    <meta property="og:site_name" content="Vienzent Jan Lugar"/>
-    <meta property="og:locale" content="en_PH"/>
-    <meta property="og:image" content="https://www.vienzent.dev/assets/images/og-cover.jpg"/>
-    <meta property="og:image:secure_url" content="https://www.vienzent.dev/assets/images/og-cover.jpg"/>
-    <meta property="og:image:alt" content="Vienzent Jan Lugar - Full-Stack Developer"/>
-    <meta property="og:image:width" content="1200"/>
-    <meta property="og:image:height" content="630"/>
-
-    <meta name="twitter:card" content="summary_large_image"/>
-    <meta name="twitter:title" content="Vienzent Jan Lugar | Full-Stack Developer"/>
-    <meta name="twitter:description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations."/>
-    <meta name="twitter:image" content="https://www.vienzent.dev/assets/images/og-cover.jpg"/>
-    <meta name="twitter:image:alt" content="Vienzent Jan Lugar - Full-Stack Developer"/>
-    <meta name="twitter:url" content="https://www.vienzent.dev/"/>
-
-    <link rel="icon" href="/favicon.ico" sizes="any"/>
-    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32"/>
-    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16"/>
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
-    <link rel="manifest" href="/site.webmanifest"/>
-
-    <link href="https://fonts.googleapis.com" rel="preconnect"/>
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary-fixed-dim": "#5fedb0",
-                        "error": "#ee7d77",
-                        "inverse-on-surface": "#565555",
-                        "tertiary-fixed-dim": "#dfeac0",
-                        "background": "#0e0e0e",
-                        "tertiary": "#f4fed3",
-                        "inverse-primary": "#006d4a",
-                        "on-secondary-container": "#bdc0bc",
-                        "on-tertiary-fixed": "#444d2e",
-                        "on-error-container": "#ff9993",
-                        "on-tertiary": "#596342",
-                        "secondary-container": "#393c39",
-                        "surface-container": "#191a1a",
-                        "outline": "#767575",
-                        "surface-container-highest": "#252626",
-                        "surface-container-high": "#1f2020",
-                        "secondary": "#9c9f9b",
-                        "on-secondary": "#1e211f",
-                        "tertiary-fixed": "#eef9cd",
-                        "primary-container": "#005236",
-                        "on-surface-variant": "#acabaa",
-                        "on-primary-fixed": "#004930",
-                        "on-background": "#e7e5e5",
-                        "surface-dim": "#0e0e0e",
-                        "surface-variant": "#252626",
-                        "on-tertiary-container": "#515a3a",
-                        "secondary-fixed-dim": "#d3d5d1",
-                        "error-dim": "#bb5551",
-                        "on-secondary-fixed": "#3d403d",
-                        "on-primary-container": "#5ae9ac",
-                        "secondary-fixed": "#e1e3df",
-                        "on-primary-fixed-variant": "#006947",
-                        "on-tertiary-fixed-variant": "#606a48",
-                        "primary": "#4edea3",
-                        "surface-tint": "#4edea3",
-                        "outline-variant": "#484848",
-                        "surface-bright": "#2b2c2c",
-                        "inverse-surface": "#fcf9f8",
-                        "on-primary": "#004a31",
-                        "on-secondary-fixed-variant": "#595c59",
-                        "on-error": "#490106",
-                        "tertiary-dim": "#dfeac0",
-                        "surface": "#0e0e0e",
-                        "secondary-dim": "#9c9f9b",
-                        "surface-container-lowest": "#000000",
-                        "on-surface": "#e7e5e5",
-                        "error-container": "#7f2927",
-                        "tertiary-container": "#e5f0c5",
-                        "primary-dim": "#3cd096",
-                        "primary-fixed": "#6ffbbe",
-                        "surface-container-low": "#131313"
-                    },
-                    fontFamily: {
-                        "headline": ["Manrope"],
-                        "body": ["Inter"],
-                        "label": ["Inter"]
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                },
-            },
-        }
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FX1ECBQ055"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-FX1ECBQ055');
     </script>
 
-    <style>
-        html {
-            scroll-behavior: smooth;
-        }
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .toast-show {
-            opacity: 1 !important;
-            transform: translateY(0) !important;
-            pointer-events: auto !important;
-        }
-    </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Vienzent Jan Lugar | Full-Stack Developer</title>
+    <meta name="description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations.">
+    <meta name="author" content="Vienzent Jan Lugar">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow, max-image-preview:large">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="theme-color" content="#0e0e0e">
+    <meta name="keywords" content="Vienzent Jan Lugar, Laravel Developer, PHP Developer, Full-Stack Developer, Web Developer, JavaScript Developer, React Developer, Vue Developer, API Developer, Software Engineer, Davao City Developer, Philippines Developer">
+
+    <link rel="canonical" href="https://www.vienzent.dev/">
+    <meta name="image" content="https://www.vienzent.dev/assets/images/og-cover.jpg">
+    <meta itemprop="name" content="Vienzent Jan Lugar | Full-Stack Developer">
+    <meta itemprop="description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations.">
+    <meta itemprop="image" content="https://www.vienzent.dev/assets/images/og-cover.jpg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vienzent Jan Lugar | Full-Stack Developer">
+    <meta property="og:description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations.">
+    <meta property="og:url" content="https://www.vienzent.dev/">
+    <meta property="og:site_name" content="Vienzent Jan Lugar">
+    <meta property="og:locale" content="en_PH">
+    <meta property="og:image" content="https://www.vienzent.dev/assets/images/og-cover.jpg">
+    <meta property="og:image:secure_url" content="https://www.vienzent.dev/assets/images/og-cover.jpg">
+    <meta property="og:image:alt" content="Vienzent Jan Lugar - Full-Stack Developer">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vienzent Jan Lugar | Full-Stack Developer">
+    <meta name="twitter:description" content="Vienzent Jan Lugar is a Full-Stack Developer specializing in Laravel, PHP, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations.">
+    <meta name="twitter:image" content="https://www.vienzent.dev/assets/images/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Vienzent Jan Lugar - Full-Stack Developer">
+    <meta name="twitter:url" content="https://www.vienzent.dev/">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet">
+    <link href="/assets/css/site.css" rel="stylesheet">
+    <script defer src="/assets/js/site.js"></script>
 
     <script type="application/ld+json">
         {
@@ -156,397 +69,174 @@
             "email": "mailto:vienzent.0000@gmail.com",
             "sameAs": [
                 "https://github.com/vienzent",
-                "https://www.linkedin.com/in/vienzent/",
-                "https://docs.google.com/document/d/e/2PACX-1vTcVuOWkgq6GpvYeZKWz3-XO5LIwGyIGQIG5XVm0AhGF1azpWMkJkrPjf8N3RQapnOnWDxF6y8y2Oqt/pub",
-                "https://docs.google.com/document/d/e/2PACX-1vR6xEwwv3bahnh2BKtuDEymcR8wEdCPfTvt92mIXSM5XjmNZmLP2sWGGAUPmPuhGJlI8zRIDIGDSBKT/pub"
+                "https://www.linkedin.com/in/vienzent/"
             ],
-            "knowsAbout": [
-                "PHP",
-                "Laravel",
-                "JavaScript",
-                "TypeScript",
-                "React",
-                "Vue",
-                "Tailwind CSS",
-                "MySQL",
-                "Docker",
-                "REST APIs"
-            ],
-            "worksFor": {
-                "@type": "Organization",
-                "name": "Scopic Software, LLC."
-            },
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Davao City",
-                "addressCountry": "PH"
-            }
+            "knowsAbout": ["PHP", "Laravel", "JavaScript", "TypeScript", "React", "Vue", "ASP.NET Core", "C#", "Tailwind CSS", "MySQL", "Docker", "REST APIs"],
+            "worksFor": {"@type": "Organization", "name": "Scopic Software, LLC."},
+            "address": {"@type": "PostalAddress", "addressLocality": "Davao City", "addressCountry": "PH"}
         }
     </script>
 </head>
-<body class="bg-background text-on-background selection:bg-primary/30 selection:text-primary">
-<div id="copy-toast" class="fixed bottom-6 left-1/2 z-[100] -translate-x-1/2 translate-y-4 opacity-0 pointer-events-none transition-all duration-300 px-4 py-3 rounded-xl bg-surface-container-high border border-outline-variant/30 text-on-surface shadow-lg">
-    Email copied
-</div>
+<body>
+<a class="site-skip-link" href="#main-content">Skip to main content</a>
 
-<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl shadow-[0_0_40px_rgba(231,229,229,0.06)]">
-    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto font-['Manrope'] tracking-tight">
-        <span class="text-xl font-bold tracking-tighter text-[#e7e5e5]">vienzent.dev</span>
-        <div class="hidden md:flex items-center gap-8">
-            <a class="text-[#e7e5e5]/60 hover:text-[#4edea3] transition-colors duration-300" href="#work">Work</a>
-            <a class="text-[#e7e5e5]/60 hover:text-[#4edea3] transition-colors duration-300" href="#tech">Tech</a>
-            <a class="text-[#e7e5e5]/60 hover:text-[#4edea3] transition-colors duration-300" href="#testimonials">Testimonials</a>
-            <a class="text-[#e7e5e5]/60 hover:text-[#4edea3] transition-colors duration-300" href="#contact">Contact</a>
-        </div>
-        <a class="px-5 py-2 rounded-lg bg-primary text-on-primary font-semibold text-sm scale-95 active:scale-90 transition-transform hover:opacity-90"
-           href="https://docs.google.com/document/d/e/2PACX-1vTcVuOWkgq6GpvYeZKWz3-XO5LIwGyIGQIG5XVm0AhGF1azpWMkJkrPjf8N3RQapnOnWDxF6y8y2Oqt/pub"
-           target="_blank"
-           rel="noopener noreferrer">Resume</a>
+<header class="site-header">
+    <div class="site-nav-shell">
+        <a class="site-brand" href="/" translate="no">vienzent.dev</a>
+        <nav class="site-nav-desktop" aria-label="Primary navigation">
+            <a href="/">Home</a>
+            <a href="/portfolio/">Portfolio</a>
+            <a href="/#about">About</a>
+            <a href="/#experience">Experience</a>
+            <a href="/#testimonials">Testimonials</a>
+            <a href="/#contact">Contact</a>
+            <a class="site-nav-resume" href="/resume/Vienzent_Jan_Lugar_Senior_PHP_Laravel_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        </nav>
+        <button class="site-menu-toggle" type="button" aria-controls="site-mobile-navigation" aria-expanded="false" aria-label="Open navigation menu">
+            <span class="site-menu-toggle-lines" aria-hidden="true"></span>
+        </button>
     </div>
-</nav>
+    <nav class="site-mobile-nav" id="site-mobile-navigation" aria-label="Mobile navigation" hidden>
+        <a href="/">Home</a>
+        <a href="/portfolio/">Portfolio</a>
+        <a href="/#about">About</a>
+        <a href="/#experience">Experience</a>
+        <a href="/#testimonials">Testimonials</a>
+        <a href="/#contact">Contact</a>
+        <a class="site-nav-resume" href="/resume/Vienzent_Jan_Lugar_Senior_PHP_Laravel_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    </nav>
+</header>
 
-<main class="pt-32">
-    <section class="max-w-7xl mx-auto px-8 py-20 lg:py-32 flex flex-col items-center text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-medium mb-8">
-            <span class="relative flex h-2 w-2">
-                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-            </span>
-            AVAILABLE FOR NEW PROJECTS
+<main id="main-content" tabindex="-1">
+    <section class="site-hero" aria-labelledby="hero-title">
+        <div class="site-content-shell site-hero-layout">
+            <div class="site-hero-copy">
+                <p class="site-availability">Open to senior remote opportunities</p>
+                <h1 id="hero-title">Vienzent Jan Lugar</h1>
+                <p class="site-hero-role">Senior PHP / Laravel Developer</p>
+                <p class="site-hero-intro">Backend-focused full-stack developer with 10+ years of experience building, modernizing, and maintaining business-critical applications. Experienced in multi-tenant SaaS, complex workflow automation, REST APIs, legacy modernization, third-party integrations, and automated testing.</p>
+                <div class="site-hero-actions">
+                    <a class="site-button site-button-primary" href="/portfolio/">View Portfolio</a>
+                    <a class="site-button site-button-secondary" href="/resume/Vienzent_Jan_Lugar_Senior_PHP_Laravel_Resume.pdf" target="_blank" rel="noopener noreferrer">Download Resume</a>
+                </div>
+                <nav class="site-profile-links" aria-label="Professional profiles">
+                    <a href="https://github.com/vienzent" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/vienzent/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </nav>
+            </div>
+            <aside class="site-hero-aside" aria-label="Professional focus">
+                <p>Multi-tenant SaaS</p>
+                <p>Workflow systems</p>
+                <p>APIs and integrations</p>
+                <p>Legacy modernization</p>
+            </aside>
         </div>
+    </section>
 
-        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter mb-6 max-w-4xl text-on-surface">
-            Vienzent Jan Lugar
-        </h1>
+    <section class="site-capabilities" id="what-i-build" aria-labelledby="what-i-build-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction">
+                <p class="site-section-label">What I Build</p>
+                <h2 id="what-i-build-title">Reliable systems for work that cannot stay vague.</h2>
+            </div>
+            <ol class="site-capability-list">
+                <li><span aria-hidden="true">01</span><div><h3>Multi-Tenant SaaS and Workflow Platforms</h3><p>Backend systems that coordinate organizations, users, roles, operational workflows, notifications, reporting, and shared web/mobile clients.</p></div></li>
+                <li><span aria-hidden="true">02</span><div><h3>APIs and Third-Party Integrations</h3><p>REST APIs and integration layers for external services, identity, payments, KYC, AI-assisted workflows, property data, storage, and enterprise systems.</p></div></li>
+                <li><span aria-hidden="true">03</span><div><h3>Legacy Modernization</h3><p>Incremental framework upgrades, architecture improvements, workflow refactoring, and safer migration of mature systems without discarding proven business behavior.</p></div></li>
+                <li><span aria-hidden="true">04</span><div><h3>Quality and Delivery</h3><p>Automated tests, contract documentation, focused regression coverage, debugging, and practical collaboration with distributed engineering, product, QA, and operations teams.</p></div></li>
+            </ol>
+        </div>
+    </section>
 
-        <p class="text-primary font-headline text-xl md:text-2xl font-semibold mb-8 tracking-tight">
-            Full-Stack Developer
-        </p>
-
-        <p class="text-on-surface/70 text-lg md:text-xl max-w-3xl leading-relaxed mb-12 font-body">
-            Full-Stack Developer with 10+ years of experience building scalable Laravel applications, APIs, and modern web platforms across healthcare, fintech, SaaS, and business operations.
-        </p>
-
-        <div class="flex flex-wrap justify-center items-center gap-4">
-            <a class="px-8 py-4 bg-primary text-on-primary font-bold rounded-xl flex items-center gap-2 hover:bg-primary-dim transition-all active:scale-95"
-               href="https://docs.google.com/document/d/e/2PACX-1vR6xEwwv3bahnh2BKtuDEymcR8wEdCPfTvt92mIXSM5XjmNZmLP2sWGGAUPmPuhGJlI8zRIDIGDSBKT/pub"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Portfolio
-                <span class="material-symbols-outlined text-sm">arrow_forward</span>
-            </a>
-
-            <div class="flex items-center gap-2">
-                <a class="px-8 py-4 border border-primary/30 text-on-surface font-bold rounded-xl hover:bg-primary/5 transition-all active:scale-95"
-                   href="https://docs.google.com/document/d/e/2PACX-1vTcVuOWkgq6GpvYeZKWz3-XO5LIwGyIGQIG5XVm0AhGF1azpWMkJkrPjf8N3RQapnOnWDxF6y8y2Oqt/pub"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Resume
-                </a>
-                <a class="p-4 border border-outline-variant/30 text-on-surface rounded-xl hover:bg-surface-container-high transition-all active:scale-95"
-                   href="/assets/files/Vienzent-Jan-Lugar-Resume.pdf"
-                   title="Download PDF"
-                   download>
-                    <span class="material-symbols-outlined">download</span>
-                </a>
+    <section class="site-projects" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction site-projects-introduction">
+                <p class="site-section-label">Selected Case Studies</p>
+                <h2 id="portfolio-title">Engineering work with the detail left intact.</h2>
+                <p>Three projects spanning multi-tenant SaaS, healthcare workflows, and enterprise operations.</p>
+            </div>
+            <div class="site-project-grid">
+                <article class="site-project site-project-featured">
+                    <a class="site-project-media site-project-media-tall" href="/portfolio/multi-tenant-property-services-saas/" aria-label="View the Property Services Operations SaaS case study"><img src="/assets/images/projects/property-services/operations-workspace.png" width="1440" height="1000" loading="lazy" alt="Reconstructed desktop operations workspace showing a generalized organization-scoped work queue with fictional records and status labels."></a>
+                    <div class="site-project-copy"><p class="site-project-meta">B2B SaaS / Operations Platform</p><h3>Property Services Operations SaaS</h3><p class="site-project-role">Full-Stack Developer — Backend-Focused</p><p>Led the Laravel backend implementation that converted an inherited B2B operations platform from single-tenant to multi-tenant behavior, then strengthened workflow reliability, API contracts, real-time updates, file handling, and regression protection within a distributed team.</p><ul class="site-technology-list" aria-label="Selected technologies"><li>Laravel 12</li><li>PHP 8.3</li><li>MySQL</li><li>Redis</li><li>PHPUnit</li></ul><p class="site-project-note">Screenshots use demonstration data from a non-production environment.</p><a class="site-project-link" href="/portfolio/multi-tenant-property-services-saas/">View the Property Services Operations SaaS case study <span aria-hidden="true">→</span></a></div>
+                </article>
+                <article class="site-project site-project-secondary">
+                    <div class="site-project-copy"><p class="site-project-meta">Healthcare SaaS / Workflow Platform</p><h3>Orthodontic Workflow SaaS</h3><p class="site-project-role">Full-Stack Developer</p><p>Led and implemented staged modernization from Laravel 7 to Laravel 11, PHP 7.4 to PHP 8.3, and React 16 to React 17 for an established multi-organization workflow platform, while contributing reusable interfaces, integration reliability, search and reporting, API work, and PHPUnit regression protection.</p><ul class="site-technology-list" aria-label="Selected technologies"><li>Laravel 7-11</li><li>PHP 7.4-8.3</li><li>React 16-17</li><li>MySQL</li><li>PHPUnit</li></ul><p class="site-project-note">Screenshots use anonymized demonstration data from a non-production environment.</p><a class="site-project-link" href="/portfolio/orthodontic-workflow-saas/">View the Orthodontic Workflow SaaS case study <span aria-hidden="true">→</span></a></div>
+                    <a class="site-project-media" href="/portfolio/orthodontic-workflow-saas/" aria-label="View the Orthodontic Workflow SaaS case study"><img src="/assets/images/projects/orthodontic/workflow-workspace.png" width="1440" height="1000" loading="lazy" alt="Reconstructed desktop workflow workspace showing a generalized fictional multi-organization queue with status labels."></a>
+                </article>
+                <article class="site-project site-project-supporting">
+                    <div class="site-project-copy"><p class="site-project-meta">Enterprise Fleet Card and Fuel Expense Management Portal</p><h3>Enterprise Fleet Card Portal</h3><p class="site-project-role">Lead Developer · Kinetique Systems Inc.</p><p>Established the ASP.NET Core 2.0 and Onion Architecture foundation for a production customer portal delivered to a major Philippine petroleum company, led major Fleet Card account-management workflows, and set up the testing foundation, within a small collaborative team.</p><ul class="site-technology-list" aria-label="Selected technologies"><li>ASP.NET Core 2.0</li><li>C#</li><li>SQL Server</li><li>Onion Architecture</li></ul><p class="site-project-note">Reconstructed demonstration based on archived application source. All records and values are synthetic; no production database, SAP system, Fleet provider, or customer data was used.</p><a class="site-project-link" href="/portfolio/enterprise-fleet-card-portal/">View the Enterprise Fleet Card Portal case study <span aria-hidden="true">→</span></a></div>
+                    <a class="site-project-media" href="/portfolio/enterprise-fleet-card-portal/" aria-label="View the Enterprise Fleet Card Portal case study"><img src="/assets/images/projects/enterprise-fleet-card-portal/enterprise-fleet-dashboard-reconstruction.webp" width="1600" height="768" loading="lazy" alt="Synthetic Fleet account dashboard using a charcoal and emerald editorial interface, with generalized account summary cards, recent activity, and a collapsed navigation rail."></a>
+                </article>
             </div>
         </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-8 py-16">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <a class="group flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-transparent hover:border-primary/20 hover:bg-surface-container-high transition-all"
-               href="https://github.com/vienzent"
-               target="_blank"
-               rel="noopener noreferrer">
-                <div class="flex items-center gap-4">
-                    <div class="w-12 h-12 flex items-center justify-center bg-surface-container-highest rounded-lg text-primary group-hover:scale-110 transition-transform">
-                        <span class="material-symbols-outlined">code</span>
-                    </div>
-                    <div>
-                        <p class="text-xs text-on-surface/40 font-semibold uppercase tracking-widest">GitHub</p>
-                        <p class="text-on-surface font-medium">@vienzent</p>
-                    </div>
-                </div>
-                <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors">open_in_new</span>
-            </a>
-
-            <a class="group flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-transparent hover:border-primary/20 hover:bg-surface-container-high transition-all"
-               href="https://www.linkedin.com/in/vienzent/"
-               target="_blank"
-               rel="noopener noreferrer">
-                <div class="flex items-center gap-4">
-                    <div class="w-12 h-12 flex items-center justify-center bg-surface-container-highest rounded-lg text-primary group-hover:scale-110 transition-transform">
-                        <span class="material-symbols-outlined">person</span>
-                    </div>
-                    <div>
-                        <p class="text-xs text-on-surface/40 font-semibold uppercase tracking-widest">LinkedIn</p>
-                        <p class="text-on-surface font-medium">Connect</p>
-                    </div>
-                </div>
-                <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors">open_in_new</span>
-            </a>
-
-            <a class="group flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-transparent hover:border-primary/20 hover:bg-surface-container-high transition-all"
-               href="https://wa.me/639109575017?text=Hi%20Vienzent%2C%20I%20found%20your%20profile%20and%20would%20like%20to%20connect%20about%20a%20potential%20opportunity."
-               target="_blank"
-               rel="noopener noreferrer">
-                <div class="flex items-center gap-4">
-                    <div class="w-12 h-12 flex items-center justify-center bg-surface-container-highest rounded-lg text-primary group-hover:scale-110 transition-transform">
-                        <span class="material-symbols-outlined">chat</span>
-                    </div>
-                    <div>
-                        <p class="text-xs text-on-surface/40 font-semibold uppercase tracking-widest">WhatsApp</p>
-                        <p class="text-on-surface font-medium">Chat Now</p>
-                    </div>
-                </div>
-                <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors">send</span>
-            </a>
-
-            <button id="copy-email-btn"
-                    class="group flex items-center justify-between p-6 bg-surface-container-low rounded-xl border border-transparent hover:border-primary/20 hover:bg-surface-container-high transition-all text-left overflow-hidden">
-
-                <div class="flex items-center gap-4 min-w-0">
-                    <div class="w-12 h-12 flex items-center justify-center bg-surface-container-highest rounded-lg text-primary group-hover:scale-110 transition-transform shrink-0">
-                        <span class="material-symbols-outlined">content_copy</span>
-                    </div>
-
-                    <div class="min-w-0">
-                        <p class="text-xs text-on-surface/40 font-semibold uppercase tracking-widest">
-                            Copy Email
-                        </p>
-
-                        <p class="text-on-surface font-medium truncate">
-                            vienzent.0000@gmail.com
-                        </p>
-                    </div>
-                </div>
-
-                <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors shrink-0">
-                    mail
-                </span>
-            </button>
-        </div>
-    </section>
-
-    <section class="max-w-7xl mx-auto px-8 py-24 grid grid-cols-1 lg:grid-cols-2 gap-20" id="tech">
-        <div>
-            <h2 class="text-3xl font-bold mb-8 tracking-tight">About</h2>
-            <p class="text-on-surface/70 text-lg leading-relaxed mb-8">
-                I build reliable web applications, APIs, and internal tools with Laravel, PHP, and modern frontend frameworks. My work focuses on clean architecture, maintainable systems, and turning complex business requirements into practical, user-friendly products.
-            </p>
-            <div class="flex flex-wrap gap-3">
-                <div class="px-4 py-2 bg-surface-container-high rounded-lg text-on-surface text-sm border border-outline-variant/10">Architecture First</div>
-                <div class="px-4 py-2 bg-surface-container-high rounded-lg text-on-surface text-sm border border-outline-variant/10">Performance Focused</div>
-                <div class="px-4 py-2 bg-surface-container-high rounded-lg text-on-surface text-sm border border-outline-variant/10">Team Oriented</div>
-            </div>
-        </div>
-
-        <div>
-            <h2 class="text-3xl font-bold mb-8 tracking-tight">Tech Stack</h2>
-            <div class="flex flex-wrap gap-4">
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">PHP / Laravel</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">JavaScript / TypeScript</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">React / Vue</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">Tailwind CSS</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">MySQL / Redis</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">Docker / DevOps</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">REST APIs</span>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 bg-surface-container-low border border-outline-variant/20 rounded-xl hover:border-primary/40 transition-colors">
-                    <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
-                    <span class="text-on-surface/90 font-medium">C# / ASP.NET</span>
-                </div>
+    <section class="site-about site-section" id="about" aria-labelledby="about-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction"><p class="site-section-label">About Me</p><h2 id="about-title">Backend depth, full-stack range, and a long view of the work.</h2></div>
+            <div class="site-about-layout">
+                <div class="site-about-copy"><p>I am a software developer from Davao City, Philippines, with more than 10 years of professional experience across PHP, Laravel, JavaScript, and .NET projects.</p><p>My strongest work is on the backend: shaping APIs, modernizing legacy applications, improving complex workflows, integrating external services, and making systems easier to test and maintain. I also work across React, Vue, and server-rendered interfaces when a project requires full-stack delivery.</p><p>I currently work with Scopic Software in distributed international teams and am exploring senior remote opportunities where I can contribute to long-lived products, backend architecture, and reliable delivery.</p></div>
+                <aside class="site-about-aside" aria-label="Professional summary"><p><strong>10+ years</strong> across PHP, Laravel, JavaScript, and .NET</p><p><strong>Primary focus</strong> backend architecture and reliable delivery</p><p><strong>Working style</strong> distributed international teams</p><p><strong>Next role</strong> senior remote opportunities</p></aside>
             </div>
         </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-8 py-24" id="work">
-        <h2 class="text-4xl font-extrabold mb-16 tracking-tighter">Featured Projects</h2>
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
-            <div class="md:col-span-8 group relative overflow-hidden bg-surface-container-low rounded-3xl p-8 lg:p-12 border border-outline-variant/10 hover:shadow-[0_0_40px_rgba(231,229,229,0.03)] transition-all">
-                <div class="flex flex-col h-full">
-                    <div class="flex justify-between items-start mb-12">
-                        <span class="text-xs font-bold tracking-[0.2em] text-primary uppercase">Healthcare SaaS</span>
-                        <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors">monitoring</span>
-                    </div>
-                    <h3 class="text-3xl font-bold mb-4">Orthodontics Workflow Platform</h3>
-                    <p class="text-on-surface/60 max-w-lg mb-8 text-base leading-relaxed">
-                        Built reusable frontend components, backend APIs, partner-facing endpoints, and AI-assisted workflow features for a complex orthodontics SaaS platform.
-                    </p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Laravel</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">ReactJS</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Redis</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Socket.IO</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="md:col-span-4 group bg-surface-container-low rounded-3xl p-8 lg:p-12 border border-outline-variant/10 hover:shadow-[0_0_40px_rgba(231,229,229,0.03)] transition-all">
-                <div class="flex flex-col h-full">
-                    <div class="flex justify-between items-start mb-12">
-                        <span class="text-xs font-bold tracking-[0.2em] text-primary uppercase">Fintech</span>
-                        <span class="material-symbols-outlined text-on-surface/20 group-hover:text-primary transition-colors">terminal</span>
-                    </div>
-                    <h3 class="text-3xl font-bold mb-4">Commission Engine</h3>
-                    <p class="text-on-surface/60 max-w-lg mb-8 text-base leading-relaxed">
-                        Migrated a legacy commission engine from Slim 2 to Laravel, improved long-term maintainability, optimized SQL for ranking and payout calculations, and built payout integration adapters.
-                    </p>
-                    <div class="mt-auto flex flex-wrap gap-2">
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Laravel</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">PHP</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Slim</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Perl</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Vue.js</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">MySQL</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="md:col-span-12 group bg-surface-container-low rounded-3xl p-8 lg:p-12 border border-outline-variant/10 flex flex-col md:flex-row gap-8 items-center hover:shadow-[0_0_40px_rgba(231,229,229,0.03)] transition-all">
-                <div class="flex-1">
-                    <span class="text-xs font-bold tracking-[0.2em] text-primary uppercase mb-6 block">Enterprise</span>
-                    <h3 class="text-3xl font-bold mb-4">Enterprise Fleet Card Portal</h3>
-                    <p class="text-on-surface/60 max-w-xl mb-8 text-base leading-relaxed">
-                        Led development of an enterprise customer portal for managing and tracking fuel expenses, with SAP ERP and third-party integrations supporting complex business workflows.
-                    </p>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">ASP.NET Core</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">C#</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">Vue.js</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">SQL Server</span>
-                        <span class="px-3 py-1 bg-surface-container-highest text-on-surface/80 rounded-full text-xs">SAP ERP</span>
-                    </div>
-                </div>
-                <div class="w-full md:w-1/3 aspect-video bg-surface-container-high rounded-2xl overflow-hidden relative">
-                    <img alt="Dashboard data visualization"
-                         class="w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700"
-                         src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMbw2UIIoQqy3wKzTlo8X9utrFfEOpS4P6V5zhe9wXoYngD-PojZbDoC-rgI2VbprxJ8uZdoetluJUps-yr5yOJF1MbISVBPPftA_hQRu6MRFF2A9mD-mmcJqDBTDjwIuY-hLGGrZ2BuMvgRZroNYUW_h-Ffdp6O0KOf0zWZyuAWU1rE146N2un8H4y1PFpb_iItvqWB9FiFVGSjp801pPJXgzHFTn0JeG5WJpgP0U5gXCGmiMS0xvIYEsdBsuQAZdyuK4DYgkkCCM"/>
-                    <div class="absolute inset-0 bg-gradient-to-tr from-surface-container-low to-transparent"></div>
-                </div>
+    <section class="site-experience site-section" id="experience" aria-labelledby="experience-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction"><p class="site-section-label">Experience</p><h2 id="experience-title">A progression through systems that needed to keep working.</h2></div>
+            <div class="site-experience-list">
+                <article><p class="site-experience-date">May 2021 – Present</p><div><h3>Scopic Software, LLC.</h3><p class="site-experience-role">Full-Stack Developer</p><p>Build and maintain applications across property services, healthcare, fintech, real estate, and other business domains. Recent work includes multi-tenant Laravel SaaS, workflow automation, APIs, external integrations, React-based interfaces, AWS-related delivery work, and PHPUnit coverage.</p></div></article>
+                <article><p class="site-experience-date">December 2018 – May 2021</p><div><h3>Naxum Online Marketing Services, LLC.</h3><p class="site-experience-role">Full-Stack Developer</p><p>Led modernization of Naxum’s core commission-engine foundation and delivered maintenance, enhancements, and client-specific compensation logic across more than 15 affiliate and direct-selling engagements.</p></div></article>
+                <article><p class="site-experience-date">May 2015 – November 2018</p><div><h3>Kinetique Systems Inc.</h3><p class="site-experience-role">Software Developer</p><p>Contributed to business applications built with .NET and PHP, including enterprise portals, ERP customizations, financial and membership systems, WordPress projects, and internal operational tools. Led the technical foundation and major Fleet Card workflows for an Enterprise Fleet Card Portal delivered to a major Philippine petroleum company.</p></div></article>
             </div>
         </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-8 py-24" id="testimonials">
-        <h2 class="text-4xl font-extrabold mb-16 tracking-tighter text-center">Testimonials</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            <div class="p-8 bg-surface-container-low rounded-3xl border border-outline-variant/10 relative">
-                <span class="material-symbols-outlined text-primary/30 absolute top-8 right-8 text-4xl">format_quote</span>
-                <p class="text-on-surface/80 italic mb-8 leading-relaxed">“Vienzent is hardworking and has the willingness to learn new things, applying it in work for more efficient and high-quality output. He is also proficient in software architecture and structures.”</p>
-                <div>
-                    <p class="font-bold text-on-surface">Linnaire Galleno</p>
-                    <p class="text-sm text-on-surface/40">Software Developer at Kinetique Systems, Inc. • 2019</p>
-                </div>
+    <section class="site-expertise site-section" id="expertise" aria-labelledby="expertise-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction site-section-introduction-narrow"><p class="site-section-label">Technical Expertise</p><h2 id="expertise-title">A stack organized around the work it supports.</h2></div>
+            <div class="site-expertise-grid">
+                <article><h3>Backend and Architecture</h3><p><strong>Primary focus:</strong> PHP, Laravel, REST APIs, multi-tenant SaaS, authorization, workflow automation, third-party integrations, queues, and background processing.</p><p class="site-expertise-supporting">Supporting experience: ASP.NET Core and Onion Architecture.</p></article>
+                <article><h3>Frontend</h3><p><strong>Primary focus:</strong> React, JavaScript, Tailwind CSS, Bootstrap, and jQuery.</p><p class="site-expertise-supporting">Supporting experience: Vue.js, Alpine.js, and TypeScript.</p></article>
+                <article><h3>Data and Infrastructure</h3><p><strong>Primary focus:</strong> MySQL, Redis, Docker, AWS S3, ECS, CloudFront, Amplify, and CI/CD.</p><p class="site-expertise-supporting">Supporting experience: SQL Server.</p></article>
+                <article><h3>Quality and Modernization</h3><p><strong>Primary focus:</strong> PHPUnit, regression testing, legacy modernization, code review, PHPStan, Rector, PHP-CS-Fixer, and ESLint.</p><p class="site-expertise-supporting">AI-assisted development with independent review and validation.</p></article>
             </div>
-
-            <div class="p-8 bg-surface-container-low rounded-3xl border border-outline-variant/10 relative">
-                <span class="material-symbols-outlined text-primary/30 absolute top-8 right-8 text-4xl">format_quote</span>
-                <p class="text-on-surface/80 italic mb-8 leading-relaxed">“Vienzent was one of the best developers we've had! He's motivated and innovative in terms of his works. He make sure that he beats deadline and that he produce excellent outputs!”</p>
-                <div>
-                    <p class="font-bold text-on-surface">Aldrin Gazo</p>
-                    <p class="text-sm text-on-surface/40">Project Manager at Infosoft International Solutions, Inc. • 2019</p>
-                </div>
-            </div>
-
-            <div class="p-8 bg-surface-container-low rounded-3xl border border-outline-variant/10 relative">
-                <span class="material-symbols-outlined text-primary/30 absolute top-8 right-8 text-4xl">format_quote</span>
-                <p class="text-on-surface/80 italic mb-8 leading-relaxed">“I've worked with Vienzent Jan since his On-the-Job training days and up until he was absorbed as a regular employee at the company as a software developer. He is a smart, hardworking guy who keeps up with the tasks on time. He has a great value for work and a sense of humor that he is known for. He is an asset worth recommending.”</p>
-                <div>
-                    <p class="font-bold text-on-surface">Ray Mino</p>
-                    <p class="text-sm text-on-surface/40">Applications &amp; Technical Support Specialist at Infosoft International Solutions, Inc. • 2019</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="text-center">
-            <a class="inline-flex items-center gap-2 text-primary hover:underline font-semibold transition-all"
-               href="https://www.linkedin.com/in/vienzent/"
-               target="_blank"
-               rel="noopener noreferrer">
-                View more on LinkedIn
-                <span class="material-symbols-outlined text-sm">north_east</span>
-            </a>
         </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-8 py-32" id="contact">
-        <div class="bg-primary rounded-[3rem] p-12 md:p-20 text-center relative overflow-hidden group">
-            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
-            <h2 class="text-4xl md:text-6xl font-extrabold text-on-primary tracking-tighter mb-8 relative z-10">
-                Ready to build something<br/>exceptional?
-            </h2>
-            <div class="flex flex-wrap justify-center gap-4 relative z-10">
-                <a class="px-10 py-5 bg-on-primary text-primary font-black rounded-2xl hover:scale-105 transition-transform"
-                   href="mailto:vienzent.0000@gmail.com">
-                    Get In Touch
-                </a>
+    <section class="site-testimonials site-section" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="site-content-shell">
+            <div class="site-section-introduction site-section-introduction-narrow"><p class="site-section-label">Testimonials</p><h2 id="testimonials-title">What teammates and project leaders say</h2></div>
+            <div class="site-quote-layout">
+                <figure class="site-quote site-quote-featured"><blockquote>“Reliable, proactive, and takes real ownership of his work.”</blockquote><figcaption><strong>Tina Beck</strong><span>Principal Project Manager</span></figcaption></figure>
+                <div class="site-quote-pair">
+                    <figure class="site-quote"><blockquote>“Hardworking and has the willingness to learn new things, applying it in work for more efficient and high-quality output.”</blockquote><figcaption><strong>Ali Benabbes</strong><span>Tech Lead</span></figcaption></figure>
+                    <figure class="site-quote"><blockquote>“Exceptional commitment, ownership, and technical leadership.”</blockquote><figcaption><strong>Ignacio Malvicino</strong><span>Senior Project Manager</span></figcaption></figure>
+                </div>
             </div>
+            <a class="site-external-link" href="https://www.linkedin.com/in/vienzent/" target="_blank" rel="noopener noreferrer">View more recommendations on LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+    </section>
+
+    <section class="site-contact site-section" id="contact" aria-labelledby="contact-title">
+        <div class="site-content-shell site-contact-layout">
+            <div class="site-contact-main"><p class="site-section-label">Contact</p><h2 id="contact-title">Let’s build reliable software</h2><p>I am open to senior remote opportunities involving PHP, Laravel, backend systems, SaaS products, API development, integrations, modernization, and backend-focused full-stack work.</p><a class="site-button site-button-primary" href="mailto:vienzent.0000@gmail.com">Start a Conversation <span aria-hidden="true">→</span></a></div>
+            <address class="site-contact-details"><a class="site-contact-email" href="mailto:vienzent.0000@gmail.com">vienzent.0000@gmail.com</a><a href="https://www.linkedin.com/in/vienzent/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/vienzent" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><p>Davao City, Philippines</p><p>GMT+8</p></address>
         </div>
     </section>
 </main>
 
-<footer class="w-full py-12 border-t border-[#484848]/20 bg-[#0e0e0e]">
-    <div class="flex flex-col md:flex-row justify-between items-center px-8 gap-6 max-w-7xl mx-auto">
-        <p class="font-['Inter'] text-sm tracking-wide text-[#e7e5e5]/40">© 2026 Vienzent Jan Lugar. Crafted with Tailwind, ChatGPT, Google Stitch, and human judgment.</p>
-        <div class="flex gap-8">
-            <a class="text-[#e7e5e5]/40 hover:text-[#e7e5e5] transition-all font-['Inter'] text-sm tracking-wide uppercase"
-               href="https://github.com/vienzent"
-               target="_blank"
-               rel="noopener noreferrer">GitHub</a>
-            <a class="text-[#e7e5e5]/40 hover:text-[#e7e5e5] transition-all font-['Inter'] text-sm tracking-wide uppercase"
-               href="https://www.linkedin.com/in/vienzent/"
-               target="_blank"
-               rel="noopener noreferrer">LinkedIn</a>
-            <a class="text-[#e7e5e5]/40 hover:text-[#e7e5e5] transition-all font-['Inter'] text-sm tracking-wide uppercase"
-               href="mailto:vienzent.0000@gmail.com">Email</a>
-        </div>
+<footer class="site-footer">
+    <div class="site-content-shell site-footer-inner">
+        <p>© 2026 Vienzent Jan Lugar. All rights reserved. This site uses Google Analytics to understand visits.</p>
+        <nav aria-label="Footer navigation">
+            <a href="/portfolio/">Portfolio</a>
+            <a href="/resume/Vienzent_Jan_Lugar_Senior_PHP_Laravel_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+            <a href="https://github.com/vienzent" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/vienzent/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </nav>
     </div>
 </footer>
-
-<script>
-    (function () {
-        const copyBtn = document.getElementById('copy-email-btn');
-        const toast = document.getElementById('copy-toast');
-        let toastTimer = null;
-
-        if (copyBtn) {
-            copyBtn.addEventListener('click', async function () {
-                try {
-                    await navigator.clipboard.writeText('vienzent.0000@gmail.com');
-                    toast.classList.add('toast-show');
-
-                    clearTimeout(toastTimer);
-                    toastTimer = setTimeout(function () {
-                        toast.classList.remove('toast-show');
-                    }, 1800);
-                } catch (error) {
-                    window.location.href = 'mailto:vienzent.0000@gmail.com';
-                }
-            });
-        }
-    })();
-</script>
 </body>
 </html>
