@@ -461,7 +461,7 @@ main { padding-top: var(--site-header-height); }
     grid-template-columns: minmax(0, 0.93fr) minmax(0, 1.07fr);
 }
 
-.site-portfolio-case-phoenix { background: var(--site-surface-project); }
+.site-portfolio-case-tint { background: var(--site-surface-project); }
 
 .site-portfolio-case-media {
     display: block;
@@ -984,6 +984,7 @@ html.media-lightbox-open, body.media-lightbox-open { overflow: hidden; }
     .site-hero-aside { max-width: var(--site-reading-width); }
     .site-project-secondary .site-project-media { order: -1; }
     .site-portfolio-case-secondary .site-portfolio-case-media { order: -1; }
+    .site-portfolio-case-supporting .site-portfolio-case-media { order: -1; }
     .site-project-media-tall { aspect-ratio: 16 / 11; }
     .site-portfolio-case-media-tall { aspect-ratio: 16 / 11; }
     .site-quote-featured { min-height: 14rem; }
